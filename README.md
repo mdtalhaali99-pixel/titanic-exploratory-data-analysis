@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Titanic EDA Project
 
 ## 📊 About
@@ -25,3 +26,6 @@ python eda.py
 - Gender affects survival
 - Passenger class affects survival
 - Age distribution patterns matter
+=======
+# titanic-exploratory-data-analysis
+>>>>>>> dd83c49dde491037900c956f01776651a030d628
